@@ -13,6 +13,11 @@ python3 -m http.server 4321 --directory ~/elvantero-site
 
 ---
 
+## Публикуван
+
+Сайтът е онлайн на **https://elvantero.com** (GitHub Pages, репо `elvantero-site`).
+`www.elvantero.com` пренасочва към основния адрес. Всяко качване в `main` се публикува автоматично.
+
 ## Готово ✓
 
 | Какво | Стойност |
@@ -59,7 +64,7 @@ python3 -m http.server 4321 --directory ~/elvantero-site
 | Цени | `index.html`, трите блока `.plan__price` и `.plan__alt` | 600 / 1 200 / 2 300 € |
 | ДДС | `index.html` → `.plans__note` | пише „без ДДС“ — потвърдете |
 | Статус на проекта | `index.html` → `.case__status` | „предстои пускане“ — сменете, щом излезе онлайн |
-| Домейн | `og:url`, `canonical`, schema `url` | `https://elvantero.com/` — сменете, ако сайтът ще е на друг адрес |
+
 
 ### Качване
 
