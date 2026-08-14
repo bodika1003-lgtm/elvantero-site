@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="bg" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Elvantero — Уебсайтове за български фирми, които носят запитвания</title>
+<meta name="description" content="Изработка и редизайн на бързи, мобилни уебсайтове за български фирми. Онлайн каталози, поддръжка на социални мрежи и реклама в Google и Meta. Безплатен одит.">
+<meta name="theme-color" content="#14253F" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B1220" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://elvantero.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="bg_BG">
+<meta property="og:title" content="Elvantero — Уебсайтове, които носят клиенти">
+<meta property="og:description" content="Бързи, модерни и мобилни сайтове за български фирми. Безплатен одит на текущото Ви онлайн присъствие.">
+<meta property="og:url" content="https://elvantero.com/">
+<meta property="og:image" content="https://elvantero.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314253F'/%3E%3Cpath d='M11 9h10M11 9v14M11 16h7M11 23h10' stroke='%23D8A93F' stroke-width='2.4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+
+<link rel="preload" href="fonts/inter-cyrillic-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-cyrillic-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css?v=2">
+<link rel="stylesheet" href="styles.css?v=8">
+
+<script>
+  // Mark JS early so reveal styles only apply when we can actually animate them back in.
+  document.documentElement.classList.remove('no-js');
+  document.documentElement.classList.add('js');
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Elvantero",
+  "description": "Уеб студио за изработка и редизайн на сайтове, поддръжка на социални мрежи и реклама в Google и Meta за български фирми.",
+  "areaServed": "BG",
+  "address": { "@type": "PostalAddress", "addressLocality": "София", "addressCountry": "BG" },
+  "url": "https://elvantero.com/"
+}
+</script>
+</head>
+<body>
+
+<a class="skip" href="#main">Към съдържанието</a>
+
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a class="brand" href="#top" aria-label="Elvantero — начало">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="30" height="30"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M11 9h10M11 9v14M11 16h7M11 23h10" stroke="#D8A93F" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand__word">Elvantero</span>
+    </a>
+
+    <nav class="nav__links" aria-label="Основна навигация">
+      <a href="#uslugi">Услуги</a>
+      <a href="#proces">Процес</a>
+      <a href="#proekti">Проекти</a>
+      <a href="#ceni">Цени</a>
+      <a href="#vaprosi">Въпроси</a>
+    </nav>
+
+    <div class="nav__actions">
+      <a class="btn btn--primary btn--sm" href="#kontakt">Безплатен одит</a>
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Меню">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile" id="mobileMenu" hidden>
+    <a href="#uslugi">Услуги</a>
+    <a href="#proces">Процес</a>
+    <a href="#proekti">Проекти</a>
+    <a href="#ceni">Цени</a>
+    <a href="#vaprosi">Въпроси</a>
+    <a href="#kontakt">Контакти</a>
+    <a class="btn btn--primary btn--full mobile__cta" href="#kontakt">Безплатен одит</a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ───────────────────────────── HERO ───────────────────────────── -->
+<section class="hero" id="top">
+  <div class="hero__glow" aria-hidden="true"></div>
+  <div class="wrap hero__inner">
+    <p class="eyebrow rv">Уеб студио · София</p>
+
+    <h1 class="hero__title">
+      <span class="line"><span class="line__in">Сайтове, които</span></span>
+      <span class="line"><span class="line__in">превръщат посетители</span></span>
+      <span class="line"><span class="line__in">в <em>клиенти</em>.</span></span>
+    </h1>
+
+    <p class="hero__lead rv">
+      Проектираме и изработваме бързи, модерни уебсайтове за български фирми — с ясна структура,
+      безупречна мобилна версия и форми, които наистина носят запитвания.
+    </p>
+
+    <div class="hero__cta rv">
+      <a class="btn btn--primary btn--lg" href="#kontakt">
+        Заявете безплатен одит
+        <svg class="btn__ico" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 6l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <a class="btn btn--ghost btn--lg" href="#proces">Вижте как работим</a>
+    </div>
+
+    <dl class="stats rv-group">
+      <div class="stat"><dt>Сайт за</dt><dd><span class="num" data-count="14">14</span> дни</dd></div>
+      <div class="stat"><dt>Мобилна версия</dt><dd><span class="num" data-count="100">100</span>%</dd></div>
+      <div class="stat"><dt>Обучение след старта</dt><dd>Включено</dd></div>
+    </dl>
+  </div>
+
+  <div class="hero__scroll" aria-hidden="true"><span></span></div>
+</section>
+
+<!-- ───────────────────────────── ПРОБЛЕМ ───────────────────────────── -->
+<section class="section section--tint" id="problem">
+  <div class="wrap">
+    <header class="shead rv">
+      <p class="eyebrow">Познато ли Ви звучи?</p>
+      <h2>Клиентите Ви търсят онлайн.<br>Въпросът е какво намират.</h2>
+    </header>
+
+    <ul class="probs rv-group" role="list">
+      <li class="prob">
+        <span class="prob__ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M4 5h16v12H4z"/><path d="M4 9h16"/><path d="m9 20 6-6"/><path d="m9 14 6 6"/></svg>
+        </span>
+        <h3>Нямате сайт</h3>
+        <p>Присъствието Ви онлайн зависи от Facebook или Google Maps — платформи, които не притежавате и не контролирате.</p>
+      </li>
+      <li class="prob">
+        <span class="prob__ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>
+        </span>
+        <h3>Сайтът е остарял</h3>
+        <p>Визия отпреди десет години, стара информация и дизайн, който не отговаря на качеството на работата Ви.</p>
+      </li>
+      <li class="prob">
+        <span class="prob__ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg>
+        </span>
+        <h3>Не работи на телефон</h3>
+        <p>Над 70% от посетителите идват от мобилен телефон. Ако там сайтът се чете трудно, те просто си тръгват.</p>
+      </li>
+      <li class="prob">
+        <span class="prob__ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>
+        </span>
+        <h3>Няма запитвания</h3>
+        <p>Сайтът стои онлайн, но не носи обаждания. Липсва ясна форма, оферта и път, по който клиентът да Ви потърси.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ───────────────────────────── УСЛУГИ ───────────────────────────── -->
+<section class="section" id="uslugi">
+  <div class="wrap">
+    <header class="shead rv">
+      <p class="eyebrow">Услуги</p>
+      <h2>Пет начина да Ви бъдем полезни</h2>
+      <p class="shead__lead">Работим с малки и средни фирми. Без излишна терминология и без пакети, които не Ви трябват.</p>
+    </header>
+
+    <div class="cards rv-group">
+      <article class="card">
+        <span class="card__n">01</span>
+        <h3>Нов уебсайт</h3>
+        <p>Компактен сайт от 5 до 7 страници с ясна структура, мобилна версия, форма за запитване и карта. Готов да Ви носи клиенти от първия ден.</p>
+        <ul role="list">
+          <li>Дизайн, съобразен с бранда Ви</li>
+          <li>Текстове и структура</li>
+          <li>Google Maps и форма за контакт</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <span class="card__n">02</span>
+        <h3>Редизайн</h3>
+        <p>Запазваме това, което работи, и обновяваме всичко останало — визия, скорост, мобилна версия и начина, по който клиентът стига до Вас.</p>
+        <ul role="list">
+          <li>Модерна визия и типография</li>
+          <li>Мобилна оптимизация</li>
+          <li>Пренос на съдържание без загуби</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <span class="card__n">03</span>
+        <h3>Каталог и записване</h3>
+        <p>Онлайн каталог с търсене или система за записване на час — за магазини, салони, клиники и сервизи, които губят време по телефона.</p>
+        <ul role="list">
+          <li>Продуктов каталог със снимки</li>
+          <li>Онлайн записване на час</li>
+          <li>Автоматични напомняния</li>
+        </ul>
+      </article>
+
+      <article class="card card--accent">
+        <span class="card__n">04</span>
+        <h3>Реклама в Google и Meta</h3>
+        <p>Сайтът е основата, рекламата е ускорителят. Настройваме проследяване и стартираме кампании, които се измерват в запитвания, не в кликове.</p>
+        <ul role="list">
+          <li>Meta пиксел и Google Analytics</li>
+          <li>Локални кампании и управление на бюджета</li>
+          <li>Месечен отчет на разбираем език</li>
+        </ul>
+      </article>
+
+      <article class="card card--accent">
+        <span class="card__n">05</span>
+        <h3>Поддръжка на социални мрежи</h3>
+        <p>Поемаме Facebook и Instagram профилите Ви, за да не остават седмици без публикация.
+           Планираме съдържанието, отговаряме на съобщенията и Ви казваме кое е донесло клиенти.</p>
+        <ul role="list">
+          <li>Съдържателен план и редовни публикации</li>
+          <li>Отговори на съобщения и коментари</li>
+          <li>Месечен отчет с изводи</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────────────────────── ПРОЦЕС ───────────────────────────── -->
+<section class="section section--dark" id="proces">
+  <div class="wrap">
+    <header class="shead shead--light rv">
+      <p class="eyebrow">Процес</p>
+      <h2>От разговор до работещ сайт</h2>
+      <p class="shead__lead">Ясни стъпки и ясни срокове. Знаете какво се случва във всеки момент.</p>
+    </header>
+
+    <ol class="steps rv-group" role="list">
+      <li class="step">
+        <span class="step__n">1</span>
+        <h3>Разговор и одит</h3>
+        <p>Разглеждаме текущото Ви онлайн присъствие и Ви казваме честно какво работи и какво не. Безплатно и без ангажимент.</p>
+      </li>
+      <li class="step">
+        <span class="step__n">2</span>
+        <h3>Структура и дизайн</h3>
+        <p>Подреждаме страниците около това, което клиентите Ви наистина търсят, и Ви показваме дизайна, преди да напишем и ред код.</p>
+      </li>
+      <li class="step">
+        <span class="step__n">3</span>
+        <h3>Изработка</h3>
+        <p>Разработваме сайта бързо и чисто — оптимизиран за телефон, за скорост и за Google. Вие следите напредъка.</p>
+      </li>
+      <li class="step">
+        <span class="step__n">4</span>
+        <h3>Старт и поддръжка</h3>
+        <p>Пускаме сайта, обучаваме Ви как да го обновявате сами и оставаме насреща за въпроси и промени.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ───────────────────────────── ПРОЕКТИ ───────────────────────────── -->
+<section class="section" id="proekti">
+  <div class="wrap">
+    <header class="shead rv">
+      <p class="eyebrow">Проекти</p>
+      <h2>Не просто сайт, а цял маркетплейс</h2>
+      <p class="shead__lead">
+        Повечето студиа спират до сайт визитка от пет страници. Ето какво изграждаме,
+        когато проектът е наистина голям.
+      </p>
+    </header>
+
+    <article class="case rv">
+      <div class="case__body">
+        <p class="case__client">СТРОЙМАРКЕТ ООД · строителни материали, София</p>
+        <h3 class="case__title">Маркетплейс с близо 40 000 продукта</h3>
+
+        <p class="case__lead">
+          СТРОЙМАРКЕТ е семейна фирма с два обекта в София и над 30 години история.
+          Задачата не беше сайт визитка, а <strong>пълноценна търговска платформа</strong> —
+          онлайн магазин, който събира каталозите на над двайсет доставчика на едно място
+          и ги прави търсими, филтрируеми и купуеми.
+        </p>
+
+        <p class="case__lead">
+          Това е разликата между сайт и маркетплейс. Сайтът показва фирмата.
+          Маркетплейсът трябва да удържи <strong>близо 40 000 артикула</strong>, всеки със
+          своя снимка, цена, наличност и място в структурата — и да остане бърз на телефон.
+        </p>
+
+        <ul class="case__points" role="list">
+          <li><strong>Каталог, който издържа на мащаба.</strong> Филтрирането, сортирането и
+            страницирането се случват на сървъра — браузърът получава само текущите 24 продукта,
+            а не целия каталог. Една категория падна от 2,3 MB на 291 KB.</li>
+          <li><strong>Всеки продукт си има място.</strong> 22 категории и 595 подкатегории,
+            в които няма нито един неподреден артикул, плюс мигновено търсене в целия каталог.</li>
+          <li><strong>Двайсет каталога, един магазин.</strong> Продуктите, снимките и цените се
+            изтеглят автоматично от каталозите на самите доставчици и се обновяват повторяемо —
+            без ръчно въвеждане на 40 000 реда.</li>
+          <li><strong>Истинска поръчка, не демо.</strong> Количка, доставка или взимане от място,
+            форма за запитване и имейл, който наистина пристига.</li>
+        </ul>
+      </div>
+
+      <aside class="case__stats" aria-label="Числа от проекта">
+        <div class="cstat"><span class="cstat__n">39 944</span><span class="cstat__l">продукта в каталога</span></div>
+        <div class="cstat"><span class="cstat__n">595</span><span class="cstat__l">подкатегории</span></div>
+        <div class="cstat"><span class="cstat__n">35 821</span><span class="cstat__l">продукта със снимка</span></div>
+        <div class="cstat"><span class="cstat__n">20+</span><span class="cstat__l">каталога на доставчици</span></div>
+        <div class="cstat cstat--wide">
+          <span class="cstat__n">291 KB</span>
+          <span class="cstat__l">тежест на страница категория — от 2,3 MB преди оптимизацията</span>
+        </div>
+        <!-- TODO: сменете статуса и добавете линк, когато платформата излезе онлайн -->
+        <p class="case__status">Статус: предаден на клиента, предстои пускане</p>
+      </aside>
+    </article>
+  </div>
+</section>
+
+<!-- ───────────────────────────── ЦЕНИ ───────────────────────────── -->
+<section class="section" id="ceni">
+  <div class="wrap">
+    <header class="shead rv">
+      <p class="eyebrow">Цени</p>
+      <h2>Прозрачни пакети</h2>
+      <p class="shead__lead">Фиксирана цена, договорена предварително. Без изненади в края на проекта.</p>
+    </header>
+
+    <div class="plans rv-group">
+      <article class="plan">
+        <h3>Старт</h3>
+        <p class="plan__for">За фирми без сайт</p>
+        <p class="plan__price"><span class="plan__from">от</span> 600 <span class="plan__cur">€</span></p>
+        <p class="plan__alt">≈ 1 173 лв.</p>
+        <ul role="list">
+          <li>До 5 страници</li>
+          <li>Мобилна версия</li>
+          <li>Форма за запитване</li>
+          <li>Google Maps и контакти</li>
+          <li>Реклама в Google и Meta</li>
+          <li class="no"><span class="vh">Не е включено: </span>Поддръжка на социални мрежи
+            <span class="plan__note">само в Бизнес и Премиум</span></li>
+          <li>Срок: 10–14 дни</li>
+        </ul>
+        <a class="btn btn--ghost btn--full" href="#kontakt">Запитване</a>
+      </article>
+
+      <article class="plan plan--featured">
+        <span class="plan__badge">Най-често избиран</span>
+        <h3>Бизнес</h3>
+        <p class="plan__for">За растящи фирми</p>
+        <p class="plan__price"><span class="plan__from">от</span> 1 200 <span class="plan__cur">€</span></p>
+        <p class="plan__alt">≈ 2 347 лв.</p>
+        <ul role="list">
+          <li>До 10 страници</li>
+          <li>Текстове и SEO основа</li>
+          <li>Каталог или записване на час</li>
+          <li>Проследяване на запитванията</li>
+          <li>Реклама в Google и Meta</li>
+          <li>Поддръжка на социални мрежи</li>
+          <li>Срок: 3–4 седмици</li>
+        </ul>
+        <a class="btn btn--primary btn--full" href="#kontakt">Запитване</a>
+      </article>
+
+      <article class="plan">
+        <h3>Премиум</h3>
+        <p class="plan__for">Сайт плюс реклама</p>
+        <p class="plan__price"><span class="plan__from">от</span> 2 300 <span class="plan__cur">€</span></p>
+        <p class="plan__alt">≈ 4 498 лв.</p>
+        <ul role="list">
+          <li>Индивидуален дизайн</li>
+          <li>Многоезична версия</li>
+          <li>Google и Meta кампании</li>
+          <li>Поддръжка на социални мрежи</li>
+          <li>Три месеца поддръжка</li>
+          <li>Срок: по договаряне</li>
+        </ul>
+        <a class="btn btn--ghost btn--full" href="#kontakt">Запитване</a>
+      </article>
+    </div>
+
+    <!-- TODO: потвърдете дали сте регистрирани по ДДС и оставете вярното изречение по-долу. -->
+    <p class="plans__note rv">Цените са ориентировъчни, без ДДС, и се уточняват след кратък разговор. Възможно е разсрочено плащане на два транша. Хостингът и домейнът се заплащат отделно и остават на Ваше име.</p>
+  </div>
+</section>
+
+<!-- ───────────────────────────── ЧЗВ ───────────────────────────── -->
+<section class="section section--tint" id="vaprosi">
+  <div class="wrap wrap--narrow">
+    <header class="shead rv">
+      <p class="eyebrow">Въпроси</p>
+      <h2>Често задавани въпроси</h2>
+    </header>
+
+    <div class="faq rv-group">
+      <details class="qa">
+        <summary><span>За колко време ще имам сайт?</span><i aria-hidden="true"></i></summary>
+        <div class="qa__body"><p>Стартовият пакет обикновено отнема между 10 и 14 дни от момента, в който получим текстовете и снимките. По-големите проекти отнемат три до четири седмици.</p></div>
+      </details>
+      <details class="qa">
+        <summary><span>Трябва ли аз да напиша текстовете?</span><i aria-hidden="true"></i></summary>
+        <div class="qa__body"><p>Не е задължително. Ако предпочитате, ние пишем текстовете вместо Вас след един разговор за бизнеса Ви — Вие само ги одобрявате.</p></div>
+      </details>
+      <details class="qa">
+        <summary><span>Ще мога ли сам да обновявам сайта?</span><i aria-hidden="true"></i></summary>
+        <div class="qa__body"><p>Да. Предаваме сайта с администрация, в която можете да променяте текстове, снимки и цени, и Ви обучаваме как да го правите. Записваме обучението, за да можете да се върнете към него.</p></div>
+      </details>
+      <details class="qa">
+        <summary><span>Какво става с досегашния ми сайт и домейн?</span><i aria-hidden="true"></i></summary>
+        <div class="qa__body"><p>Домейнът остава Ваш и продължава да работи. Прехвърляме съдържанието, което си струва да се запази, и пренасочваме старите адреси, за да не губите позиции в Google.</p></div>
+      </details>
+      <details class="qa">
+        <summary><span>Работите ли извън София?</span><i aria-hidden="true"></i></summary>
+        <div class="qa__body"><p>Да. Работим с фирми в цялата страна — целият процес може да мине онлайн. За клиенти в София и региона предлагаме и среща на място.</p></div>
+      </details>
+      <details class="qa">
+        <summary><span>Какво включва безплатният одит?</span><i aria-hidden="true"></i></summary>
+        <div class="qa__body"><p>Разглеждаме сайта Ви на компютър и на телефон, проверяваме скоростта, мобилната версия, формите и как изглеждате в Google, и Ви изпращаме кратък списък с конкретни препоръки. Дори да не работим заедно, списъкът остава за Вас.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────────────────────── КОНТАКТ ───────────────────────────── -->
+<section class="section section--cta" id="kontakt">
+  <div class="wrap cta">
+    <div class="cta__text rv">
+      <p class="eyebrow">Контакти</p>
+      <h2>Да започнем с безплатен одит</h2>
+      <p>Оставете данните си и в рамките на един работен ден ще получите кратък анализ на онлайн присъствието Ви — какво работи, какво спъва запитванията и какво бихме направили първо.</p>
+
+      <ul class="contact" role="list">
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>
+          <a href="mailto:office@elvantero.com">office@elvantero.com</a>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg>
+          <a href="tel:+359888975728">+359 888 975 728</a>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <span>София, България</span>
+        </li>
+      </ul>
+    </div>
+
+    <form class="form rv" id="form" method="POST" action="https://formspree.io/f/mdenzgyk" novalidate>
+      <input type="hidden" name="_subject" value="Ново запитване от elvantero.com">
+      <div class="hp" aria-hidden="true">
+        <label for="f-gotcha">Оставете това поле празно</label>
+        <input id="f-gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off">
+      </div>
+      <div class="field">
+        <label for="f-name">Име <span class="req">(задължително)</span></label>
+        <input id="f-name" name="name" type="text" autocomplete="name" required
+               aria-describedby="f-name-err" placeholder="Иван Иванов">
+        <p class="err" id="f-name-err" aria-live="polite"></p>
+      </div>
+      <div class="field">
+        <label for="f-company">Фирма</label>
+        <input id="f-company" name="company" type="text" autocomplete="organization" placeholder="Име на фирмата">
+      </div>
+      <div class="row">
+        <div class="field">
+          <label for="f-phone">Телефон <span class="req">(задължително)</span></label>
+          <input id="f-phone" name="phone" type="tel" autocomplete="tel" required
+                 aria-describedby="f-phone-err" placeholder="0888 000 000">
+          <p class="err" id="f-phone-err" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="f-email">Имейл</label>
+          <input id="f-email" name="email" type="email" autocomplete="email"
+                 aria-describedby="f-email-err" placeholder="ivan@firma.bg">
+          <p class="err" id="f-email-err" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="field">
+        <label for="f-site">Текущ сайт <span class="opt">(ако имате)</span></label>
+        <input id="f-site" name="site" type="text" inputmode="url" autocomplete="url" placeholder="firma.bg">
+      </div>
+      <div class="field">
+        <label for="f-msg">С какво можем да помогнем?</label>
+        <textarea id="f-msg" name="message" rows="3" placeholder="Накратко за бизнеса Ви и какво искате да постигнете."></textarea>
+      </div>
+
+      <button class="btn btn--primary btn--full btn--lg" id="formBtn" type="submit">
+        <span class="btn__spin" aria-hidden="true"></span>
+        <span class="btn__label">Изпратете запитване</span>
+      </button>
+      <p class="form__fine">Ще използваме данните само за да се свържем с Вас. Без бюлетини и без препращане към трети страни.</p>
+      <p class="form__ok" id="formOk" role="status" tabindex="-1" hidden></p>
+      <p class="form__err" id="formErr" role="alert" tabindex="-1" hidden></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__inner">
+    <a class="brand brand--foot" href="#top">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="26" height="26"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M11 9h10M11 9v14M11 16h7M11 23h10" stroke="#D8A93F" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand__word">Elvantero</span>
+    </a>
+    <p class="foot__tag">Уебсайтове за български фирми.</p>
+    <nav class="foot__links" aria-label="Долна навигация">
+      <a href="#uslugi">Услуги</a>
+      <a href="#ceni">Цени</a>
+      <a href="#vaprosi">Въпроси</a>
+      <a href="#kontakt">Контакти</a>
+    </nav>
+    <p class="foot__copy">© <span id="year">2026</span> Elvantero. Всички права запазени.</p>
+  </div>
+</footer>
+
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script src="main.js?v=8" defer></script>
+</body>
+</html>

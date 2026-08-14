@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#162946"/>
+      <stop offset="55%"  stop-color="#14253F"/>
+      <stop offset="100%" stop-color="#0C1729"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.12" r="0.55">
+      <stop offset="0%"   stop-color="#D8A93F" stop-opacity="0.30"/>
+      <stop offset="60%"  stop-color="#D8A93F" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#D8A93F" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <!-- brand mark: the same E used in the site favicon -->
+  <g transform="translate(90,84)">
+    <rect width="72" height="72" rx="16" fill="#D8A93F"/>
+    <path d="M25 20h25M25 20v32M25 36h17M25 52h25"
+          stroke="#14253F" stroke-width="5.5" fill="none" stroke-linecap="round"/>
+  </g>
+  <text x="182" y="137" font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="42" font-weight="700" fill="#FFFFFF" letter-spacing="-0.5">Elvantero</text>
+
+  <!-- headline -->
+  <text x="90" y="300" font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="72" font-weight="700" fill="#FFFFFF" letter-spacing="-2.4">Сайтове, които</text>
+  <text x="90" y="384" font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="72" font-weight="700" fill="#FFFFFF" letter-spacing="-2.4">превръщат посетители</text>
+  <text x="90" y="468" font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="72" font-weight="700" letter-spacing="-2.4">
+    <tspan fill="#FFFFFF">в </tspan><tspan fill="#D8A93F">клиенти</tspan><tspan fill="#FFFFFF">.</tspan>
+  </text>
+
+  <!-- footer rule + meta -->
+  <rect x="90" y="524" width="1020" height="1" fill="#FFFFFF" opacity="0.16"/>
+  <text x="90" y="570" font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="25" font-weight="500" fill="#A9B6CC">Уеб студио · София</text>
+  <text x="1110" y="570" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="25" font-weight="600" fill="#D8A93F">elvantero.com</text>
+</svg>
